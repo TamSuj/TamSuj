@@ -9,8 +9,6 @@
 
 - 📫 You can reach me at **[LinkedIn](https://www.linkedin.com/in/tammy-suj/)**
 
-- 📄 View [my resume](https://drive.google.com/file/d/1uDi80tpm_sqYjCK5LkGD4OiUo5130ZQd/view?usp=sharing)
-
 - ⚡ Fun fact **I'm a trilingual (🇹🇭, 🇺🇸, 🇨🇳)**
 
 <h3 align="left">Connect with me:</h3>
