@@ -7,7 +7,7 @@
 
 - 💬 I have experience in **backend development (Payment, Ads), computational biology, and research**
 
-- 📫 You can reach me at **[tammysujaritchai@gmail.com](mailto:tammysujaritchai@gmail.com)**
+- 📫 You can reach me at **[LinkedIn](https://www.linkedin.com/in/tammy-suj/)**
 
 - 📄 View [my resume](https://drive.google.com/file/d/1uDi80tpm_sqYjCK5LkGD4OiUo5130ZQd/view?usp=sharing)
 
